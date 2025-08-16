@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Noise-Cancelling Headphones",
+    "description": "Over-ear ANC with 30h battery",
+    "category": "Electronics",
+    "brand": "SoundPro",
+    "image": "https://via.placeholder.com/400x300?text=Headphones",
+    "price": 129.99,
+    "stock": 25,
+    "rating": 4.5
+  },
+  {
+    "name": "4K Smart TV 55\"",
+    "description": "Dolby Vision, HDR10+, 60Hz",
+    "category": "Electronics",
+    "brand": "ViewMax",
+    "image": "https://via.placeholder.com/400x300?text=4K+TV",
+    "price": 499.0,
+    "stock": 10,
+    "rating": 4.2
+  },
+  {
+    "name": "Men's Running Shoes",
+    "description": "Breathable mesh, lightweight",
+    "category": "Fashion",
+    "brand": "Runlite",
+    "image": "https://via.placeholder.com/400x300?text=Running+Shoes",
+    "price": 59.0,
+    "stock": 40,
+    "rating": 4.1
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "Hot-swappable, RGB backlight",
+    "category": "Electronics",
+    "brand": "KeyMech",
+    "image": "https://via.placeholder.com/400x300?text=Keyboard",
+    "price": 89.99,
+    "stock": 30,
+    "rating": 4.6
+  },
+  {
+    "name": "Cotton T-Shirt",
+    "description": "100% cotton, regular fit",
+    "category": "Fashion",
+    "brand": "Cotty",
+    "image": "https://via.placeholder.com/400x300?text=T-Shirt",
+    "price": 14.99,
+    "stock": 100,
+    "rating": 4.0
+  }
+]
